@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="POST">
+    <label>Mood for Today:</label>
+    <select name="mood" required>
+        <option value="Happy">😄 Happy</option>
+        <option value="Okay">🙂 Okay</option>
+        <option value="Sad">😢 Sad</option>
+        <option value="Anxious">😰 Anxious</option>
+        <option value="Tired">😴 Tired</option>
+    </select>
+
+    <label>Energy Level (1 = low, 5 = high):</label>
+    <input type="number" name="energy" min="1" max="5" required>
+
+    <label>Notes:</label>
+    <textarea name="note" rows="4" placeholder="Write anything…"></textarea>
+
+    <button type="submit">💾 Save Mood</button>
+</form>
+{% endblock %}

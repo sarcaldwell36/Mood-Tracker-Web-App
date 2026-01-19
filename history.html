@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<p style="text-align:center; font-size:1.1em; margin-top:10px;">
+    Here’s a look at how your moods have been recently 🌟
+</p>
+
+<table>
+    <tr>
+        <th>Date</th>
+        <th>Mood for Today</th>
+        <th>Energy Level</th>
+        <th>Extra Notes</th>
+    </tr>
+    {% for entry in entries %}
+    <tr>
+        <td>{{ entry.date }}</td>
+        <td class="mood-{{ entry.mood | lower }}">{{ entry.mood }}</td>
+        <td>{{ entry.energy }}</td>
+        <td>{{ entry.note }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
+
