@@ -53,7 +53,7 @@ def index():
     return render_template("index.html")
 
 # Hardcoded password
-PASSWORD = "midiario"  # Change this to whatever you like
+PASSWORD = "enterpasswordhere"  # Change this to whatever you like
 
 @app.route("/login", methods=["GET", "POST"])
 def login():
